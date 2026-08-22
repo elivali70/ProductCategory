@@ -1,0 +1,46 @@
+﻿@using ProductCategory.Models.Entity
+@model Product
+<h2 class="mb-3 align-content-lg-center text-bg-success ">
+    مشاهده جزییات کالا با شناسه  @Model.Id
+    <form>
+        <div class="mb-3">
+            <label class="form-check-label" for="ProductId">
+                شناسه کالا
+            </label>
+            <input type="number" class="form-control" id="ProductId" value="@Model.Id" readonly="readonly"/>
+        </div>
+        <div class="mb-3">
+            <label class="form-check-label" for="ProductName">
+                نام کالا
+            </label>
+            <input type="text" class="form-control" id="ProductName" value="@Model.Name" readonly="readonly" />
+        </div>
+        <div class="mb-3">
+            <label class="form-check-label" for="ProductPrice">
+                قیمت 
+            </label>
+            <input type="number" class="form-control" id="ProductPrice" value="@Model.Price" readonly="readonly" />
+        </div>
+        <div class="mb-3">
+            <label class="form-check-label" for="ProductProduce">
+                تاریخ تولید
+            </label>
+            <input type="date" class="form-control" id="ProductProduce" value="@Model.ProduceDate" readonly="readonly" />
+        </div>
+        <div class="mb-3">
+            <label class="form-check-label" for="ProductCategory">
+                دسته بندی 
+            </label>
+            <input type="text" class="form-control" id="ProductCategory" value="@Model.Category" readonly="readonly" />
+        </div>
+        <div class="mb-3">
+            <label class="form-check-label" for="ProductCategoryId">
+               شناسه دسته یندی
+            </label>
+            <input type="number" class="form-control" id="ProductCategoryId" value="@Model.CategoryId" readonly="readonly" />
+        </div>
+        <div class="mb-3">
+
+            <a class="btn btn-warning" asp-controller="Prodauct" asp-action="Index">بازگشت</a>
+        </div>
+    </form>
